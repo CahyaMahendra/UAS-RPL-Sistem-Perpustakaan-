@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detail Buku</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<i class="fa-solid fa-book-open"></i>
+
+<h2>Library</h2>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Dashboard</a></li>
+
+<li><a href="history.html">History</a></li>
+
+<li><a href="account.html">Account</a></li>
+
+<li><a href="login.html">Logout</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+<section class="detail-container">
+
+<div class="detail-image">
+
+<img src="assets/buku1.jpg" alt="Cover Buku">
+
+</div>
+
+
+<div class="detail-info">
+
+<h2>Algoritma dan Pemrograman</h2>
+
+<p><b>Penulis :</b> Abdul Kadir</p>
+
+<p><b>Penerbit :</b> Andi Publisher</p>
+
+<p><b>Tahun :</b> 2023</p>
+
+<p><b>Kategori :</b> Pemrograman</p>
+
+<p><b>Jumlah Halaman :</b> 450 Halaman</p>
+
+<p><b>ISBN :</b> 978-602-1234-56-7</p>
+
+<p>
+
+Buku ini membahas dasar-dasar algoritma dan pemrograman menggunakan bahasa yang mudah dipahami.
+
+Materi disusun mulai dari konsep dasar, flowchart, pseudocode hingga implementasi menggunakan berbagai bahasa pemrograman.
+
+Sangat cocok digunakan oleh mahasiswa maupun pelajar.
+
+</p>
+
+<span class="status" id="statusBuku">
+
+<i class="fa-solid fa-circle-check"></i>
+
+Tersedia
+
+</span>
+
+<br>
+
+<div class="aksi-wrapper">
+
+<button class="aksi-btn" id="aksiBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+Aksi
+
+<i class="fa-solid fa-chevron-down aksi-chevron"></i>
+
+</button>
+
+<div class="aksi-menu" id="aksiMenu">
+
+<button class="aksi-item" id="btnPinjam" data-judul="Algoritma dan Pemrograman">
+
+<i class="fa-solid fa-book"></i>
+
+Pinjam Buku
+
+</button>
+
+<button class="aksi-item" id="btnKembalikan" data-judul="Algoritma dan Pemrograman">
+
+<i class="fa-solid fa-rotate-left"></i>
+
+Kembalikan Buku
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="toast-container" id="toastContainer"></div>
+
+
+<section class="book-container">
+
+<div class="book-card">
+
+<img src="assets/buku2.jpg">
+
+<h3>Basis Data</h3>
+
+<p>Fathansyah</p>
+
+<button>Lihat Buku</button>
+
+</div>
+
+<div class="book-card">
+
+<img src="assets/buku3.jpg">
+
+<h3>HTML CSS</h3>
+
+<p>Jubilee</p>
+
+<button>Lihat Buku</button>
+
+</div>
+
+<div class="book-card">
+
+<img src="assets/buku4.jpg">
+
+<h3>JavaScript</h3>
+
+<p>Eko Kurniawan</p>
+
+<button>Lihat Buku</button>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>
+
+©2026 Perpustakaan Digital
+
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

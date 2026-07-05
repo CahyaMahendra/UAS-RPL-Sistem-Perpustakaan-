@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Riwayat Peminjaman</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<i class="fa-solid fa-book-open"></i>
+
+<h2>Library</h2>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Dashboard</a></li>
+
+<li><a class="active" href="history.html">History</a></li>
+
+<li><a href="account.html">Account</a></li>
+
+<li><a href="login.html">Logout</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero-small">
+
+<h1>Riwayat Peminjaman Buku</h1>
+
+<p>Lihat semua aktivitas peminjaman buku Anda.</p>
+
+</section>
+
+<section class="history-search">
+
+<input type="text" id="searchHistory" placeholder="Cari Judul Buku...">
+
+<button onclick="searchHistory()">
+
+<i class="fa fa-search"></i> Cari
+
+</button>
+
+</section>
+
+<section class="history">
+
+<table id="historyTable">
+
+<thead>
+
+<tr>
+
+<th>No</th>
+
+<th>Judul Buku</th>
+
+<th>Tanggal Pinjam</th>
+
+<th>Tanggal Kembali</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>1</td>
+
+<td>Algoritma dan Pemrograman</td>
+
+<td>10 Juni 2026</td>
+
+<td>17 Juni 2026</td>
+
+<td><span class="badge success">Dikembalikan</span></td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>Basis Data</td>
+
+<td>18 Juni 2026</td>
+
+<td>25 Juni 2026</td>
+
+<td><span class="badge warning">Dipinjam</span></td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>HTML & CSS</td>
+
+<td>02 Juli 2026</td>
+
+<td>09 Juli 2026</td>
+
+<td><span class="badge danger">Terlambat</span></td>
+
+</tr>
+
+<tr>
+
+<td>4</td>
+
+<td>JavaScript Dasar</td>
+
+<td>05 Juli 2026</td>
+
+<td>12 Juli 2026</td>
+
+<td><span class="badge warning">Dipinjam</span></td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<footer>
+
+<p>©2026 Perpustakaan Digital</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
